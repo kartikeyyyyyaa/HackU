@@ -52,7 +52,7 @@ Most forecasting demos show you their best day. This one is built to survive scr
 **1. The forecast is genuinely 24 hours ahead.**
 Every lag and rolling feature is constructed with an explicit ≥24 h shift at the point the feature matrix is built — so leakage-safety is structural, not a per-function promise. Proof Mode carries a runtime assertion that *refuses to serve* a replay window if it could contain post-issue-time information.
 
-**2. Tomorrow's weather is a forecast, not hindsight.**
+**2. Tomorrow's weather is a forecast,not hindsight.**
 We use a real archived day-ahead weather forecast, never the observed temperature for the target hour. Because that forecast is measurably cold-biased, we apply an adaptive per-time-of-day bias correction computed from the **past 30 days only**.
 
 **3. The system knows when it's unreliable.**
