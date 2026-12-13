@@ -6,7 +6,7 @@ Built for **Origin Hackathon PS-1: AI-based Electricity Demand Prediction System
 
 ### 🚀 [**Try it live → powerwatch-delhi.streamlit.app**](https://powerwatch-delhi.streamlit.app/)
 
-*No install, no signup. Pick any day, drag the temperature slider, or open Proof Mode and replay a real Delhi peak.*
+*No install, no signup. Pick any day, drag the temperature slider, or open Proof Mode and replay a real Delhi peak electricity hours.*
 
 [![Live demo](https://img.shields.io/badge/▶_live_demo-powerwatch--delhi.streamlit.app-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://powerwatch-delhi.streamlit.app/)
 
