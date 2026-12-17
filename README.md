@@ -19,7 +19,7 @@ Built for **Origin Hackathon PS-1: AI-based Electricity Demand Prediction System
 
 ---
 
-## The problem
+## PROBLEM
 
 Delhi's peak power demand keeps setting records every summer — **8,392.6 MW** on 12 June 2025 in our own dataset, and higher still in 2024. DISCOMs and the SLDC have to commit to power procurement a day in advance. Get it wrong low and you risk load-shedding; get it wrong high and you pay for reserve capacity nobody used.
 
